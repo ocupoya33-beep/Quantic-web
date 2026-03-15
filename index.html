@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quantic — Desarrollo web moderno, rápido y optimizado para generar clientes. Software y sitios web premium.">
+    <title>Quantic | Desarrollo Web & Software Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- NAVBAR                                       -->
+    <!-- ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">Q</span>
+                <span class="logo-text">Quantic</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+            </ul>
+            <a href="#contacto" class="nav-cta">Empezar proyecto</a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- HERO — Video + Presentation Split            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-video reveal">
+                    <video autoplay loop muted playsinline>
+                        <source src="cubo.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero-content reveal">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        Agencia de desarrollo web
+                    </div>
+                    <h1 class="hero-title">
+                        Construimos software y sitios web que hacen <span class="gradient-text">crecer tu negocio</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Somos Quantic, una agencia especializada en desarrollo web moderno, rápido y optimizado para generar clientes. Transformamos ideas en productos digitales de alto impacto.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Proyectos entregados</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Clientes satisfechos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3x</span>
+                            <span class="stat-label">Más conversiones</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contacto" class="btn btn-primary">
+                            <span>Solicitar cotización</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#proyectos" class="btn btn-secondary">
+                            <span>Ver proyectos</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SERVICIOS                                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Nuestros servicios</span>
+                <h2 class="section-title">Soluciones digitales que <span class="gradient-text">transforman</span></h2>
+                <p class="section-desc">Creamos experiencias digitales excepcionales que impulsan el crecimiento de tu negocio</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal" data-delay="0">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <h3>Desarrollo web profesional</h3>
+                    <p>Sitios web de alto rendimiento optimizados para velocidad, SEO y conversión de clientes potenciales.</p>
+                    <div class="service-tags">
+                        <span>Landing Pages</span>
+                        <span>E-commerce</span>
+                        <span>Web Apps</span>
+                    </div>
+                </div>
+                <div class="service-card reveal" data-delay="100">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Diseño UI/UX</h3>
+                    <p>Interfaces intuitivas y atractivas que conectan con tus usuarios y generan experiencias memorables.</p>
+                    <div class="service-tags">
+                        <span>Prototipado</span>
+                        <span>User Research</span>
+                        <span>Design Systems</span>
+                    </div>
+                </div>
+                <div class="service-card reveal" data-delay="200">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+                    </div>
+                    <h3>Software a medida</h3>
+                    <p>Desarrollo de aplicaciones personalizadas que automatizan procesos y escalan con tu negocio.</p>
+                    <div class="service-tags">
+                        <span>APIs</span>
+                        <span>Dashboards</span>
+                        <span>Automatización</span>
+                    </div>
+                </div>
+                <div class="service-card reveal" data-delay="300">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>Optimización digital</h3>
+                    <p>Aceleramos tu presencia digital con automatización, IA y estrategias de conversión avanzadas.</p>
+                    <div class="service-tags">
+                        <span>SEO</span>
+                        <span>Performance</span>
+                        <span>Integración IA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- TECNOLOGÍAS                                  -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section section-alt" id="tecnologias">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Stack tecnológico</span>
+                <h2 class="section-title">Tecnologías de <span class="gradient-text">vanguardia</span></h2>
+                <p class="section-desc">Utilizamos las herramientas más modernas para crear productos digitales escalables y de alto rendimiento</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card reveal" data-delay="0">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 24 24" width="40" height="40"><circle cx="12" cy="12" r="2.5" fill="#61DAFB"/><ellipse cx="12" cy="12" rx="11" ry="4.2" fill="none" stroke="#61DAFB" stroke-width="1"/><ellipse cx="12" cy="12" rx="11" ry="4.2" fill="none" stroke="#61DAFB" stroke-width="1" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4.2" fill="none" stroke="#61DAFB" stroke-width="1" transform="rotate(120 12 12)"/></svg>
+                    </div>
+                    <span class="tech-name">React</span>
+                </div>
+                <div class="tech-card reveal" data-delay="50">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="#000"><path d="M11.572 0c-.176 0-.31.001-.358.007a19.76 19.76 0 0 1-.364.033C7.443.346 4.25 2.185 2.228 5.012a11.875 11.875 0 0 0-2.119 5.243c-.096.659-.108.854-.108 1.747s.012 1.089.108 1.748c.652 4.506 3.86 8.292 8.209 9.695.779.25 1.6.422 2.534.525.363.04 1.935.04 2.299 0 1.611-.178 2.977-.577 4.323-1.264.207-.106.247-.134.219-.158-.02-.013-.9-1.193-1.955-2.62l-1.919-2.592-2.404-3.558a338.739 338.739 0 0 0-2.422-3.556c-.009-.002-.018 1.579-.023 3.51-.007 3.38-.01 3.515-.052 3.595a.426.426 0 0 1-.206.214c-.075.037-.14.044-.495.044H7.81l-.108-.068a.44.44 0 0 1-.157-.171l-.05-.106.006-4.703.007-4.705.072-.092a.645.645 0 0 1 .174-.143c.096-.047.134-.051.54-.051.478 0 .558.018.682.154.035.038 1.337 1.999 2.895 4.361a4536.672 4536.672 0 0 0 4.468 6.756l1.39 2.1.07-.046a12.024 12.024 0 0 0 2.673-2.463c1.228-1.63 2.048-3.545 2.378-5.543.096-.659.108-.854.108-1.748 0-.893-.012-1.088-.108-1.747-.652-4.506-3.86-8.292-8.208-9.695a12.597 12.597 0 0 0-2.499-.523A21.228 21.228 0 0 0 11.572 0zm4.069 7.217c.347 0 .408.005.486.047a.473.473 0 0 1 .237.277c.018.06.023 1.365.018 4.304l-.006 4.218-.744-1.14-.746-1.14v-3.066c0-1.982.01-3.097.023-3.15a.478.478 0 0 1 .233-.296c.096-.05.13-.054.5-.054z"/></svg>
+                    </div>
+                    <span class="tech-name">Next.js</span>
+                </div>
+                <div class="tech-card reveal" data-delay="100">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="#68A063"><path d="M11.998 24c-.321 0-.641-.084-.922-.247L8.14 22.016c-.438-.245-.224-.332-.08-.383.635-.22.763-.271 1.44-.654.071-.04.163-.025.236.015l2.255 1.339c.082.045.198.045.275 0l8.795-5.076c.082-.047.134-.141.134-.238V6.942c0-.1-.052-.192-.137-.242l-8.791-5.072c-.081-.047-.189-.047-.271 0L3.205 6.7c-.087.05-.139.144-.139.243v10.075c0 .096.052.189.134.236l2.409 1.392c1.307.654 2.108-.116 2.108-.891V7.787c0-.142.114-.253.256-.253h1.115c.139 0 .255.112.255.253v9.968c0 1.745-.95 2.745-2.604 2.745-.508 0-.909 0-2.026-.551l-2.306-1.328A1.851 1.851 0 0 1 1.5 17.018V6.942c0-.655.35-1.267.922-1.596L11.217.27a1.926 1.926 0 0 1 1.846 0l8.794 5.076c.572.329.923.941.923 1.596v10.076c0 .655-.351 1.267-.923 1.597l-8.794 5.076c-.281.159-.601.247-.922.247l-.143.062z"/></svg>
+                    </div>
+                    <span class="tech-name">Node.js</span>
+                </div>
+                <div class="tech-card reveal" data-delay="150">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="#38BDF8"><path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z"/></svg>
+                    </div>
+                    <span class="tech-name">Tailwind</span>
+                </div>
+                <div class="tech-card reveal" data-delay="200">
+                    <div class="tech-logo">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#A855F7" stroke-width="1.5"><path d="M12 2a5 5 0 0 1 5 5v2a5 5 0 0 1-10 0V7a5 5 0 0 1 5-5z"/><path d="M12 14v4"/><circle cx="12" cy="21" r="1"/><path d="M4 10c0 4.418 3.582 8 8 8s8-3.582 8-8" stroke-linecap="round"/><path d="M9 2.5c-.5.5-1 2-1 4.5M15 2.5c.5.5 1 2 1 4.5"/></svg>
+                    </div>
+                    <span class="tech-name">APIs e IA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- PROYECTOS                                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section" id="proyectos">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Portafolio</span>
+                <h2 class="section-title">Proyectos que <span class="gradient-text">inspiran</span></h2>
+                <p class="section-desc">Cada proyecto es una oportunidad para crear algo extraordinario</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal" data-delay="0">
+                    <div class="project-image">
+                        <img src="images/project-ecommerce.png" alt="Plataforma E-commerce" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">E-commerce</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Plataforma E-commerce</h3>
+                        <p>Tienda online de alto rendimiento con pasarela de pagos integrada</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-delay="100">
+                    <div class="project-image">
+                        <img src="images/project-saas.png" alt="Dashboard Analytics" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">SaaS</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Dashboard Analytics</h3>
+                        <p>Panel de control con visualización de datos en tiempo real</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-delay="200">
+                    <div class="project-image">
+                        <img src="images/project-mobile.png" alt="App Móvil" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Mobile App</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>App Móvil</h3>
+                        <p>Aplicación mobile-first con experiencia de usuario premium</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-delay="300">
+                    <div class="project-image">
+                        <img src="images/project-landing.png" alt="Landing Corporativa" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Landing Page</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Landing Corporativa</h3>
+                        <p>Sitio web corporativo diseñado para maximizar conversiones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- PROCESO                                      -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section section-alt" id="proceso">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Cómo trabajamos</span>
+                <h2 class="section-title">Nuestro <span class="gradient-text">proceso</span></h2>
+                <p class="section-desc">Un enfoque estructurado para convertir ideas en productos digitales exitosos</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step reveal" data-delay="0">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                    </div>
+                    <h3>Análisis</h3>
+                    <p>Estudiamos tu negocio, tu audiencia y tus objetivos para definir la estrategia perfecta.</p>
+                </div>
+                <div class="process-connector reveal"></div>
+                <div class="process-step reveal" data-delay="100">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Diseño</h3>
+                    <p>Creamos prototipos y diseños visuales que reflejan la identidad de tu marca.</p>
+                </div>
+                <div class="process-connector reveal"></div>
+                <div class="process-step reveal" data-delay="200">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+                    </div>
+                    <h3>Desarrollo</h3>
+                    <p>Construimos tu producto con código limpio, tecnología moderna y las mejores prácticas.</p>
+                </div>
+                <div class="process-connector reveal"></div>
+                <div class="process-step reveal" data-delay="300">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                    </div>
+                    <h3>Lanzamiento</h3>
+                    <p>Desplegamos, optimizamos y te acompañamos para asegurar el éxito de tu proyecto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- BENEFICIOS                                   -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section" id="beneficios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">¿Por qué elegirnos?</span>
+                <h2 class="section-title">Beneficios de trabajar con <span class="gradient-text">Quantic</span></h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card reveal" data-delay="0">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>Sitios ultra rápidos</h3>
+                    <p>Rendimiento optimizado con tiempos de carga inferiores a 2 segundos para una experiencia fluida.</p>
+                </div>
+                <div class="benefit-card reveal" data-delay="100">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                    </div>
+                    <h3>Diseño moderno</h3>
+                    <p>Interfaces visualmente impactantes que transmiten profesionalismo y confianza a tus clientes.</p>
+                </div>
+                <div class="benefit-card reveal" data-delay="200">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3>Optimización para conversión</h3>
+                    <p>Estrategias y diseños enfocados en convertir visitantes en clientes reales de tu negocio.</p>
+                </div>
+                <div class="benefit-card reveal" data-delay="300">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Soporte técnico</h3>
+                    <p>Garantía de funcionamiento y soporte continuo para que tu proyecto nunca se detenga.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- CTA FINAL                                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="cta-section" id="contacto">
+        <div class="cta-bg-effects">
+            <div class="cta-glow cta-glow-1"></div>
+            <div class="cta-glow cta-glow-2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <span class="section-tag">¿Listo para empezar?</span>
+                <h2 class="cta-title">Convierte tu idea en un <span class="gradient-text">producto digital</span></h2>
+                <p class="cta-desc">Hablemos sobre tu proyecto y descubre cómo podemos ayudarte a alcanzar tus objetivos digitales.</p>
+                <a href="mailto:hola@quantic.dev" class="btn btn-primary btn-large">
+                    <span>Empezar proyecto</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- FOOTER                                       -->
+    <!-- ═══════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">Q</span>
+                        <span class="logo-text">Quantic</span>
+                    </a>
+                    <p>Desarrollo web moderno y software premium para hacer crecer tu negocio.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#tecnologias">Tecnologías</a></li>
+                        <li><a href="#proyectos">Proyectos</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Desarrollo Web</a></li>
+                        <li><a href="#">Diseño UI/UX</a></li>
+                        <li><a href="#">Software a medida</a></li>
+                        <li><a href="#">Optimización digital</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:hola@quantic.dev">hola@quantic.dev</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Quantic. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
